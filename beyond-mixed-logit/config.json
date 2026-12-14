@@ -1,0 +1,8 @@
+{
+  "seeds": [101, 202, 303, 404, 505, 606],
+  "diversion_power": 24,
+  "elasticity_power": 24,
+  "price_change": 0.01,
+  "four_product_seed": 123,
+  "four_product_power": 24
+}

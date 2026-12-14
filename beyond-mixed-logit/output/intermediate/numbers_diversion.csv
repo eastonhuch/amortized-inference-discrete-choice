@@ -1,0 +1,7 @@
+name,value,description
+Gumbel: directional ratios below 0.5 or above 2,52,Out of 110 directional ratios
+Probit: directional ratios below 0.5 or above 2,59,Out of 110 directional ratios
+Gumbel vs Probit diversion-ratio Pearson correlation (pair averages),0.8219591445,"55 product pairs, averaging the two directions"
+Gumbel vs Probit diversion-ratio Spearman correlation (pair averages),0.776182402,"55 product pairs, averaging the two directions"
+Gumbel vs Probit diversion-ratio Pearson correlation (directional),0.815229214,110 directional ratios
+Gumbel vs Probit diversion-ratio Spearman correlation (directional),0.7783007597,110 directional ratios

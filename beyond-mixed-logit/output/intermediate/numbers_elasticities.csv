@@ -1,0 +1,32 @@
+name,value,description
+Controlled elasticity ratios above one,22,Out of 22 (11 products x 2 models): |3-factor| / |3-factor tastes with IID period errors|
+"Gumbel: controlled ratio on average distance, Intercept",4.799643266,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on average distance, Distance coefficient",-2.949787476,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on average distance, SE coefficient",0.6833017419,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on average distance, R2",0.6743396898,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on nearest-alternative distance, Intercept",3.470088509,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on nearest-alternative distance, Distance coefficient",-1.620232719,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on nearest-alternative distance, SE coefficient",0.2845436246,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Gumbel: controlled ratio on nearest-alternative distance, R2",0.7827309213,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+Gumbel: pairs closer than IID,52,Pairwise exact period-error distances (IID distance is sqrt(2))
+Gumbel: pairs farther than IID,2,Pairwise exact period-error distances (IID distance is sqrt(2))
+Gumbel: mean pairwise distance,0.9621302225,Pairwise exact period-error distances (IID distance is sqrt(2))
+Gumbel: mean pairwise squared distance,0.9983677749,Pairwise exact period-error distances (IID distance is sqrt(2))
+Gumbel: change in mean squared distance vs IID,-1.001632225,Pairwise exact period-error distances (IID distance is sqrt(2))
+Gumbel: marginal-variance contribution,-1.003666771,Part of the change in mean squared distance due to marginal variances
+Gumbel: covariance contribution,0.002034546206,Part of the change in mean squared distance due to covariances
+"Probit: controlled ratio on average distance, Intercept",3.855470116,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on average distance, Distance coefficient",-2.351638588,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on average distance, SE coefficient",0.4482198948,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on average distance, R2",0.7536069269,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on nearest-alternative distance, Intercept",2.667323972,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on nearest-alternative distance, Distance coefficient",-1.163492443,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on nearest-alternative distance, SE coefficient",0.2260463574,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+"Probit: controlled ratio on nearest-alternative distance, R2",0.7464292953,OLS of |3-factor| / |3-factor tastes with IID period errors| elasticity ratio on the distance index
+Probit: pairs closer than IID,48,Pairwise exact period-error distances (IID distance is sqrt(2))
+Probit: pairs farther than IID,6,Pairwise exact period-error distances (IID distance is sqrt(2))
+Probit: mean pairwise distance,1.082214061,Pairwise exact period-error distances (IID distance is sqrt(2))
+Probit: mean pairwise squared distance,1.259733592,Pairwise exact period-error distances (IID distance is sqrt(2))
+Probit: change in mean squared distance vs IID,-0.7402664084,Pairwise exact period-error distances (IID distance is sqrt(2))
+Probit: marginal-variance contribution,-0.7686450344,Part of the change in mean squared distance due to marginal variances
+Probit: covariance contribution,0.02837862597,Part of the change in mean squared distance due to covariances
