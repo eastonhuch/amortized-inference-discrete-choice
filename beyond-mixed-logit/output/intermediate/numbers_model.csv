@@ -1,0 +1,61 @@
+name,value,description
+Gumbel: persistent MINRES RMS off-diagonal residual,0.003679715606,Six-factor MINRES fit to the persistent correlation matrix
+Gumbel: persistent MINRES max abs off-diagonal residual,0.01619950647,Six-factor MINRES fit to the persistent correlation matrix
+Gumbel: persistent selected-MDS variance share,0.7977206156,Share of positive MDS eigenvalues in the dimensions shown in Figure 2
+"Gumbel: persistent MDS vs factor correlation, axis 1",0.988667082,Figure 2 vs Figure 1 coordinates
+"Gumbel: persistent MDS vs factor correlation, axis 2",0.9910454188,Figure 2 vs Figure 1 coordinates
+"Gumbel: persistent MDS vs factor correlation, axis 3",0.9473120122,Figure 2 vs Figure 1 coordinates
+Gumbel: period-error MDS variance share,0.7634860489,Share of positive MDS eigenvalues in the first three dimensions (Figure 4)
+"Gumbel: period MDS vs factor correlation, axis 1",0.8886697408,Figure 4 vs Figure 3 coordinates
+"Gumbel: period MDS vs factor correlation, axis 2",0.9406055862,Figure 4 vs Figure 3 coordinates
+"Gumbel: period MDS vs factor correlation, axis 3",0.8532582368,Figure 4 vs Figure 3 coordinates
+Probit: persistent MINRES RMS off-diagonal residual,0.006250115258,Six-factor MINRES fit to the persistent correlation matrix
+Probit: persistent MINRES max abs off-diagonal residual,0.01863510338,Six-factor MINRES fit to the persistent correlation matrix
+Probit: persistent selected-MDS variance share,0.797979318,Share of positive MDS eigenvalues in the dimensions shown in Figure 2
+"Probit: persistent MDS vs factor correlation, axis 1",0.9917537388,Figure 2 vs Figure 1 coordinates
+"Probit: persistent MDS vs factor correlation, axis 2",0.9655727298,Figure 2 vs Figure 1 coordinates
+"Probit: persistent MDS vs factor correlation, axis 3",0.8306936755,Figure 2 vs Figure 1 coordinates
+Probit: period-error MDS variance share,0.7593150791,Share of positive MDS eigenvalues in the first three dimensions (Figure 4)
+"Probit: period MDS vs factor correlation, axis 1",0.9750675462,Figure 4 vs Figure 3 coordinates
+"Probit: period MDS vs factor correlation, axis 2",0.9541783333,Figure 4 vs Figure 3 coordinates
+"Probit: period MDS vs factor correlation, axis 3",0.9527103844,Figure 4 vs Figure 3 coordinates
+Gumbel: dense period-error leading-3 variance share,0.7791030597,Figure 5
+"Gumbel: dense vs 3-factor period coordinate correlation, axis 1",0.9009853623,Figure 5 vs Figure 3
+"Gumbel: dense vs 3-factor period coordinate correlation, axis 2",0.8456961527,Figure 5 vs Figure 3
+"Gumbel: dense vs 3-factor period coordinate correlation, axis 3",0.9724109679,Figure 5 vs Figure 3
+Gumbel: dense vs 3-factor period distance correlation,0.941671271,Pearson correlation of the 55 pairwise exact distances
+Gumbel: persistent vs period distance Pearson correlation,0.818691554,55 pairwise exact distances (Figure 6)
+Gumbel: persistent vs period distance Spearman correlation,0.8384559885,55 pairwise exact distances (Figure 6)
+Gumbel: persistent vs period 2D Procrustes similarity,0.9200048081,Figure 6
+"Gumbel: persistent vs period aligned MDS correlation, axis 1",0.9339323694,Figure 6
+"Gumbel: persistent vs period aligned MDS correlation, axis 2",0.9235204825,Figure 6
+Probit: dense period-error leading-3 variance share,0.8449996513,Figure 5
+"Probit: dense vs 3-factor period coordinate correlation, axis 1",0.9199747748,Figure 5 vs Figure 3
+"Probit: dense vs 3-factor period coordinate correlation, axis 2",0.2855117562,Figure 5 vs Figure 3
+"Probit: dense vs 3-factor period coordinate correlation, axis 3",0.9527520637,Figure 5 vs Figure 3
+Probit: dense vs 3-factor period distance correlation,0.9222278187,Pearson correlation of the 55 pairwise exact distances
+Probit: persistent vs period distance Pearson correlation,0.8927304165,55 pairwise exact distances (Figure 6)
+Probit: persistent vs period distance Spearman correlation,0.9003607504,55 pairwise exact distances (Figure 6)
+Probit: persistent vs period 2D Procrustes similarity,0.9397738087,Figure 6
+"Probit: persistent vs period aligned MDS correlation, axis 1",0.9663347182,Figure 6
+"Probit: persistent vs period aligned MDS correlation, axis 2",0.9218298087,Figure 6
+Period factor cross-model correlation: Form,0.9671757854,Probit vs Gumbel Figure 3 coordinates
+Period factor cross-model correlation: Positioning,0.9062438454,Probit vs Gumbel Figure 3 coordinates
+Period factor cross-model correlation: Quality,0.9841521263,Probit vs Gumbel Figure 3 coordinates
+"Gumbel: mean period-error variance/scale, unit-dose products",0.6601598087,Diagonal of the 3-factor S (Gumbel) or Sigma (probit)
+"Gumbel: mean period-error variance/scale, liquid products",0.357050476,"Diagonal of the 3-factor S (Gumbel) or Sigma (probit); includes the base product, normalized to 1"
+"Gumbel: persistent variance ratio, unit-dose to liquid",1.402086151,"Mean diagonal of the double-centered persistent covariance, unit-dose products divided by liquid products"
+Gumbel: persistent exact vs factor-map distance correlation,0.9079337923,Pearson correlation over the 55 product pairs (Figure 1)
+Gumbel: average vs nearest-alternative distance index correlation,0.9221880608,Pearson correlation across the 11 products (Table 9 regressors)
+"Gumbel: decrease in |price coefficient|, IID to 3-factor (percent)",35.09844716,Table 10
+"Gumbel: decrease in RMS transitory distance, IID to 3-factor (percent)",29.34705332,Root-mean-squared pairwise exact period-error distance (sqrt(2) under IID)
+"Gumbel: decrease in |price coefficient| / RMS transitory distance, IID to 3-factor (percent)",8.140345329,Price coefficient divided by the root-mean-squared pairwise period-error distance
+"Probit: mean period-error variance/scale, unit-dose products",0.8071608609,Diagonal of the 3-factor S (Gumbel) or Sigma (probit)
+"Probit: mean period-error variance/scale, liquid products",0.4787099612,"Diagonal of the 3-factor S (Gumbel) or Sigma (probit); includes the base product, normalized to 1"
+"Probit: persistent variance ratio, unit-dose to liquid",1.526108954,"Mean diagonal of the double-centered persistent covariance, unit-dose products divided by liquid products"
+Probit: persistent exact vs factor-map distance correlation,0.9032894299,Pearson correlation over the 55 product pairs (Figure 1)
+Probit: average vs nearest-alternative distance index correlation,0.9406970125,Pearson correlation across the 11 products (Table 9 regressors)
+"Probit: decrease in |price coefficient|, IID to 3-factor (percent)",22.66711963,Table 10
+"Probit: decrease in RMS transitory distance, IID to 3-factor (percent)",20.63585219,Root-mean-squared pairwise exact period-error distance (sqrt(2) under IID)
+"Probit: decrease in |price coefficient| / RMS transitory distance, IID to 3-factor (percent)",2.55942702,Price coefficient divided by the root-mean-squared pairwise period-error distance
+Gumbel vs probit persistent exact distance correlation,0.9119919298,Pearson correlation over the 55 product pairs

@@ -1,6 +1,8 @@
 # amortized-inference-discrete-choice
 
 Code implementing the methods of "Amortized Inference for Correlated Discrete Choice Models via Equivariant Neural Networks" by Easton Huch and Michael Keane.
+The directory `beyond-mixed-logit` also contains the code for the paper "Beyond Mixed Logit: Persistent Tastes, Transitory Shocks, and the Structure of Product Substitution" by the same authors.
+The latter project uses the fitted models from the former; see `beyond-mixed-logit/README.md` for details specific to the Beyond Mixed Logit paper.
 
 ## Setup
 
